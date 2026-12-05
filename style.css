@@ -507,7 +507,7 @@ nav.main a:hover {
 @media(max-width:920px) {
     .hero-inner {
         grid-template-columns: 1fr;
-        padding-top: 40px
+        padding: 40px
     }
 
     .hero-photo {
